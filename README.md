@@ -1,18 +1,194 @@
 ## 🤖 [ANDMORE Exhibitor List Scraper](https://apify.com/skython/andmore-exhibitor-list-scraper)
 
-Simple web scraper for extracting exhibitor data from trade show exhibitor lists provided by **ANDMORE**. Easily scrape company profiles including **company details, websites, social media links, product groups, brands, and more**. 
+Simple web scraper for extracting exhibitor data from trade show exhibitor lists provided by **ANDMORE**. Easily scrape company profiles including **company details, websites, social media links, product categories, brands, and more**. 
 
 Ideal for **B2B lead generation, market research, event networking, and competitive analysis**. Supports multiple **ANDMORE** exhibition websites with a consistent HTML structure.
 
+> [Apify](https://apify.com/) is a cloud platform and marketplace for web scraping and automation tools.
 
-## 🔎 Testing Exhibitor List URLs for FREE
+---
+
+## Contents
+
+- [Features](#features)
+
+- [Use Cases](#use-cases)
+
+- [Supported Website Structure](#supported-website-structure)
+
+- [Supported ANDMORE Events (Exhibitor Lists)](#supported-andmore-events-exhibitor-lists)
+
+- [Testing Exhibitor List URLs](#testing-exhibitor-list-urls-for-free)
+
+- [Exhibitor List Scraper - All-In-One Version](#exhibitor-list-scraper---all-in-one-version)
+
+- [Data Fields](#data-fields)
+
+- [Example Output](#example-output)
+
+- [My Other Exhibitor List Scrapers](#my-other-exhibitor-list-scrapers)
+
+---
+
+## Features
+
+- Scrape all exhibitor profiles from supported ANDMORE event websites
+
+- Extract detailed data from every exhibitor profile page
+
+- Company primary information (address, email, phone, website)
+
+- Social media links (Facebook, Instagram, Twitter, YouTube)
+
+- Contact person details
+
+- Two output formats (Single-Row & Multi-Row)
+
+- Multi-Row format for Excel-friendly product category filtering
+
+- Export to JSON, CSV, and Excel
+
+---
+
+## Use Cases
+
+- **B2B Lead Generation:** Build targeted contact lists for marketing and sales outreach. 
+
+- **Market Research:** Analyze exhibitors by product categories, brands, and sectors.  
+
+- **Event Networking:** Familiarize yourself with exhibitors before attending trade fairs.  
+
+- **Competitive Analysis:** Track competitor participation and product focus areas.
+
+---
+
+## Supported Website Structure
+
+- This scraper is designed to extract data from exhibitor directories with the same HTML structure as the supported ANDMORE exhibitor lists below.
+
+- Take a look at some of the event websites from the below list. Your event website URL might be in that list.
+
+- If you are not sure about if this actor is capable of scraping your event URL, test it with [**Exhibitor List Scrapers URL Tester**](https://apify.com/skython/exhibitor-list-scrapers-router) actor.
+
+---
+
+## Supported ANDMORE Events (Exhibitor Lists)
+
+> The following partial list includes ANDMORE exhibitor directory URLs that have been tested so far. Other ANDMORE events or different events with the same website structure may also be supported.
+
+> Some event URLs may have been updated or canceled entirely; please check them before using.
+
+- [AmericasMart 2026 Exhibitor List – americasmart.com](https://www.americasmart.com/exhibitor/exhibitor-directory)
+
+- [Atlanta Market 2026 Exhibitor List – atlantamarket.com](https://www.atlantamarket.com/exhibitor/exhibitor-directory)
+
+- [Atlanta Apparel 2026 Exhibitor List – atlanta-apparel.com](https://www.atlanta-apparel.com/exhibitor/exhibitor-directory)
+
+- [Las Vegas Market 2026 Exhibitor List – lasvegasmarket.com](https://www.lasvegasmarket.com/exhibitor/exhibitor-directory)
+
+- [Las Vegas Apparel 2026 Exhibitor List – lasvegas-apparel.com](https://www.lasvegas-apparel.com/search/exhibitors)
+
+---
+
+## Testing Exhibitor List URLs for FREE
 
 - Since I have multiple exhibitor list scraper actors for different types of trade event websites, it might be hard to find the correct actor for your exhibitor list URL.
 
 - Use [**Exhibitor List Scrapers URL Tester**](https://apify.com/skython/exhibitor-list-scrapers-router) actor to test your exhibitor list URLs **for FREE** and see which scraper can process them.
 
+---
 
-## 👇 Check My Other Exhibitor List Scrapers
+## Exhibitor List Scraper - All-In-One Version
+
+- I also provide an **All-In-One** version that combines **my 30+ exhibitor list scrapers** into a single actor.
+
+- Instead of searching for the correct scraper for each event URL, simply provide the event URL and the actor automatically selects the appropriate scraper.
+
+- ➡️ [Exhibitor List Scraper - All-In-One](https://apify.com/skython/exhibitor-list-scraper)
+
+---
+
+## Data Fields
+
+<table>
+  <thead>
+    <tr>
+    <th><span style="font-size:14px;">Company</span></th>
+    <th><span style="font-size:14px;">Social</span></th>
+    <th><span style="font-size:14px;">Additional</span></th>
+    </tr>
+  </thead>
+    <tbody>
+        <tr>
+            <td>Profile URL</td>
+            <td>LinkedIn</td>
+            <td>Hall Stands</td>
+        </tr>
+        <tr>
+            <td>Company Name</td>
+            <td>Facebook</td>
+            <td>Product Categories</td>
+        </tr>
+        <tr>
+            <td>Address</td>
+            <td>Instagram</td>
+            <td>Description</td>
+        </tr>
+        <tr>
+            <td>Website</td>
+            <td>Twitter / X</td>
+            <td>Contact Persons</td>
+        </tr>
+        <tr>
+            <td>Email</td>
+            <td>YouTube</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>Phone</td>
+            <td></td>
+            <td></td>
+        </tr>
+    </tbody>
+</table>
+
+---
+
+## Example Output
+
+```json
+{
+  "___exhibitor_profile_url": "https://www.atlantamarket.com/exhibitor/118861",
+  "__company_name": "Alison Gardiner Designs",
+  "_company_address": "Times Square Building, Longton, Staffordshire, Stoke on Trent, ST3 1DN, United Kingdom",
+  "_company_country": "United Kingdom",
+  "_company_email": "support@alisongardiner.co.uk",
+  "_company_phone": "917-382-1454",
+  "_company_website": "www.alisongardiner.co.uk",
+  "_hall_stands": "B1 19-E21",
+  "_social_url_facebook": "https://www.facebook.com/AlisonGardinerDesigns",
+  "_social_url_instagram": "https://www.instagram.com/alisongardinerdesigns/?hl=en",
+  "_social_url_twitter": "https://twitter.com/alisongdesigns",
+  "description": "Alison is a well-loved illustrator with a range of UK-made giftware...",
+  "contact_persons": [
+    {
+      "_name": "Alastair Gregory",
+      "email": "support@alisongardiner.co.uk",
+      "role": "Showroom Contact"
+    },
+    {
+      "_name": "Alastair Gregory",
+      "email": "alas****@alisongardiner.co.uk",
+      "role": "Admin Contact"
+    }
+  ],
+  "product_categories": ["Calendars & Planners", "Candles and Holders", "China", "Christmas", "Gift Wrap & Packaging", "Greeting Cards", "Holiday/Seasonal", "Pottery & Ceramics", "Religious Gifts", "Souvenir / Novelties", "Stationery/Paper Goods", "Tea Towels", "Wreaths & Garlands"]
+}
+```
+
+---
+
+## My Other Exhibitor List Scrapers
 
 - [Exhibitor List Scraper - All-In-One](https://apify.com/skython/exhibitor-list-scraper)
 
@@ -72,26 +248,6 @@ Ideal for **B2B lead generation, market research, event networking, and competit
 
 - [IME Events Exhibitor List Scraper](https://apify.com/skython/ime-events-exhibitor-list-scraper)
 
+- [Comexposium Exhibitor List Scraper V2](https://apify.com/skython/comexposium-exhibitor-list-scraper-2)
 
-## 🎯 Supported Website Structure
-
-- This scraper is designed to extract data from exhibitor directories with the same HTML structure as the supported ANDMORE exhibitor lists below.
-
-- Take a look at some of the event websites from the below list. Your event website URL might be in that list.
-
-- If you are not sure about if this actor is capable of scraping your event URL, test it with [**Exhibitor List Scrapers URL Tester**](https://apify.com/skython/exhibitor-list-scrapers-router) actor.
-
-
-## 🌐 Supported ANDMORE Events (Exhibitor Lists)
-
-**Note:** *The following partial list includes ANDMORE exhibitor directory URLs that have been tested so far. Other ANDMORE events or different events with the same website structure may also be supported.*
-
-- [AmericasMart 2026 Exhibitor List – americasmart.com](https://www.americasmart.com/exhibitor/exhibitor-directory)
-
-- [Atlanta Market 2026 Exhibitor List – atlantamarket.com](https://www.atlantamarket.com/exhibitor/exhibitor-directory)
-
-- [Atlanta Apparel 2026 Exhibitor List – atlanta-apparel.com](https://www.atlanta-apparel.com/exhibitor/exhibitor-directory)
-
-- [Las Vegas Market 2026 Exhibitor List – lasvegasmarket.com](https://www.lasvegasmarket.com/exhibitor/exhibitor-directory)
-
-- [Las Vegas Apparel 2026 Exhibitor List – lasvegas-apparel.com](https://www.lasvegas-apparel.com/search/exhibitors)
+- [Informa Markets Exhibitor List Scraper V3](https://apify.com/skython/informa-markets-exhibitor-list-scraper-3)
